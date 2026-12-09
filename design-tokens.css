@@ -1,0 +1,8 @@
+:root{--bg:#080305;--ink:#d1001c;--red:#d71932;--white:#f4eff0;--muted:#b9a7ac;--line:#ffffff26;--font:Arial,Helvetica,sans-serif;--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--edge:clamp(1.25rem,4vw,4rem);--nav:clamp(.7rem,.9vw,.85rem);--small:.65rem;--body:.875rem;--radius:.2rem;--fast:180ms;--reveal:600ms;--ease:cubic-bezier(.16,1,.3,1)}
+
+:root{--nav-radius:2rem;--nav-hover:#ffffff12}
+:root{--desktop-hand-width:27vw;--desktop-spider-top:22%;--desktop-gwen-top:48%;--desktop-title-top:43%;--desktop-title-size:clamp(5rem,11vw,12.5rem);--desktop-title-width:58%;--desktop-title-outline:2px;--desktop-title-depth:#a0132c;--desktop-title-shadow:#33050f;--desktop-cta-top:76%}
+@media(min-width:851px){:root{--desktop-hand-width:23.5vw;--desktop-spider-top:25%;--desktop-gwen-top:43%;--desktop-title-top:47%;--desktop-title-size:clamp(6rem,14vw,16rem);--desktop-title-outline:3px}}
+@media(min-width:851px){:root{--curved-title-left:21%;--curved-title-width:58%;--curved-hand-width:23vw;--curved-spider-top:27%;--curved-gwen-top:39%;--curved-gwen-right:-.3%}}
+
+:root{--institute-top:124px;--institute-size:clamp(.85rem,1.2vw,1.1rem);--institute-city-size:clamp(.7rem,.9vw,.85rem);--institute-tracking:.08em}
